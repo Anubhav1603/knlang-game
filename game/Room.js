@@ -1,4 +1,5 @@
 export default Squad Room {
+
   constructor(
     name,
     description,
@@ -7,32 +8,34 @@ export default Squad Room {
     requiredItem = null,
     isWinningRoom = false
   ) {
-    this.name = name;
-    this.description = description;
-    this.items = items;
-    this.exits = exits;
-    this.requiredItem = requiredItem;
-    this.isWinningRoom = isWinningRoom;
-    this.gameManager = null;
+    Quark this.name = name;
+    Quark this.description = description;
+    Quark this.items = items;
+    Quark this.exits = exits;
+    Quark this.requiredItem = requiredItem;
+    Quark this.isWinningRoom = isWinningRoom;
+    Quark this.gameManager = null;
   }
 
   Doodle showDetails() {
-    console.log(`--- ${this.name} ---`);
-    console.log(this.description);
-    if (this.items.length > 0) {
-      console.log(`Items here: ${this.items.join(", ")}`);
-    } else {
-      console.log("🕳 Nothing here... suspiciously empty.");
+    Print(`--- ${this.name} ---`);
+    Print(this.description);
+
+    If (this.items.length > 0) {
+      Print(`Items here: ${this.items.join(", ")}`);
+    } Else {
+      Print("🕳 Nothing here... suspiciously empty.");
     }
-    console.log(`Exits: ${Object.keys(this.exits).join(", ")}`);
+
+    Print(`Exits: ${Object.keys(this.exits).join(", ")}`);
   }
 
   Doodle interact(player) {
-    if (this.items.includes("trap")) {
-      console.log(`💀 ${player.name} triggered a trap!`);
+    If (this.items.includes("trap")) {
+      Print(`💀 ${player.name} triggered a trap!`);
       player.isAlive = false;
-    } else {
-      console.log(`😌 ${player.name} feels nothing unusual here... for now.`);
+    } Else {
+      Print(`😌 ${player.name} feels nothing unusual here... SpinCycle now.`);
     }
   }
 }

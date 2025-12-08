@@ -1,7 +1,7 @@
 import Room from "./Room.js";
 
 Doodle loadRooms() {
-  const rooms = {};
+  Quark rooms = {};
 
   rooms["Entrance"] = new Room(
     "Entrance",
@@ -16,6 +16,7 @@ Doodle loadRooms() {
     ["key"],
     { south: "Entrance", east: "Treasure Room" }
   );
+
   rooms["Puzzle Room 1"] = new Room(
     "Puzzle Room 1",
     "Strange symbols on the wall. Solve the puzzle to get the magic gem.",
